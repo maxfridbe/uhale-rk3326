@@ -1,0 +1,6 @@
+# Device dumps and backups (may contain serials / personal data)
+dumps/
+backups/
+*.img
+*.bin
+*.log
